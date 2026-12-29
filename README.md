@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pypdfium2 للغة APL
 
 عرض ملفات PDF. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pypdfium2`.
